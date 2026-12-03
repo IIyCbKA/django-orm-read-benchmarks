@@ -9,7 +9,7 @@ from core.models import Booking, Ticket
 from django.db import transaction
 from django.utils import timezone
 
-COUNT = int(os.environ.get('WARMUP_ITERATIONS', '10'))
+COUNT = int(os.environ.get('WARMUP_ITERATIONS', '20'))
 
 
 def warm_up() -> None:
