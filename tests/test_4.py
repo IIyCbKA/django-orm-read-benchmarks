@@ -42,7 +42,7 @@ def main() -> None:
   elapsed = statistics.median(elapsed_results)
 
   print(
-    f'Test 4. Retrieval of 2,500 rows as model instances\n'
+    f'Test 4. Retrieval of {LIMIT} rows as model instances\n'
     f'elapsed_ns={elapsed}'
   )
 

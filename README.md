@@ -44,7 +44,7 @@ Each cycle starts from a fresh runtime copy of the golden database. After the
 cycle, its containers, networks and runtime volumes are removed. All tests are
 read-only, so the data is identical for every cycle.
 
-Each test is repeated `SELECT_REPEATS` times (default 25) and prints the median
+Each test is repeated `SELECT_REPEATS` times (default 75) and prints the median
 wall-clock time of the ORM call as `elapsed_ns`. The output is shown in the
 terminal and saved to `logs.txt` next to `runner.sh`. The file is cleared
 before the first cycle, and every cycle is marked with an `iteration <k>` line.
@@ -66,7 +66,7 @@ Compose.
 6. Retrieval of `LIMIT` rows as tuples of field values
 
 Tests 1-3 use `.first()` on the plain, `values()` and `values_list()`
-querysets. Tests 4-6 use `order_by('pk')[:LIMIT]` (default `LIMIT=1000`) and
+querysets. Tests 4-6 use `order_by('pk')[:LIMIT]` (default `LIMIT=2500`) and
 evaluate the queryset with `list()`, so the query is executed inside the
 measured interval.
 

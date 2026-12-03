@@ -42,7 +42,7 @@ def main() -> None:
   elapsed = statistics.median(elapsed_results)
 
   print(
-    f'Test 6. Retrieval of 2,500 rows as tuples of field values\n'
+    f'Test 6. Retrieval of {LIMIT} rows as tuples of field values\n'
     f'elapsed_ns={elapsed}'
   )
 

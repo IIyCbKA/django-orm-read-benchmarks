@@ -42,7 +42,7 @@ def main() -> None:
   elapsed = statistics.median(elapsed_results)
 
   print(
-    f'Test 5. Retrieval of 2,500 rows as key-value dictionaries\n'
+    f'Test 5. Retrieval of {LIMIT} rows as key-value dictionaries\n'
     f'elapsed_ns={elapsed}'
   )
 
